@@ -21,4 +21,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: StandOnTheLetter-1.21.4
-          path: fabric/build/libs/*.jar
+          path: "**/build/libs/*.jar"
