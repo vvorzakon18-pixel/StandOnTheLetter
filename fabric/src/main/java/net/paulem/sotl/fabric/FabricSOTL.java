@@ -32,7 +32,7 @@ public class FabricSOTL implements ModInitializer, SOTL<FabricSOTL> {
         instance = this;
         logger().info("Initializing SOTL");
 
-        MidnightConfig.register(MOD_ID, FabricConfig.class);
+        MidnightConfig.init(MOD_ID, FabricConfig.class);
 
         // Every mod has registered its blocks by then
         ServerLifecycleEvents.SERVER_STARTING.register(server -> {
