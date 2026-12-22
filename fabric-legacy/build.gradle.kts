@@ -3,7 +3,7 @@ plugins {
     java
 }
 
-val minecraftVersion = "1.21.11"
+val minecraftVersion = "1.21.4"
 
 sourceSets.main {
     java.srcDir("../fabric/src/main/java")
@@ -15,9 +15,9 @@ dependencies {
 
     minecraft("com.mojang:minecraft:$minecraftVersion")
     mappings(loom.officialMojangMappings())
-    modImplementation("net.fabricmc:fabric-loader:0.20.1")
-    modImplementation("net.fabricmc.fabric-api:fabric-api:0.141.6+$minecraftVersion")
-    modImplementation("maven.modrinth:midnightlib:1.10.0+$minecraftVersion-fabric")
+    modImplementation("net.fabricmc:fabric-loader:0.16.10")
+    modImplementation("net.fabricmc.fabric-api:fabric-api:0.119.4+$minecraftVersion")
+    modImplementation("maven.modrinth:midnightlib:1.7.3+$minecraftVersion-fabric")
 }
 
 tasks.withType<JavaCompile>().configureEach {
