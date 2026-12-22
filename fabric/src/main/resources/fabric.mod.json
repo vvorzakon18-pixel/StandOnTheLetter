@@ -39,7 +39,7 @@
   ],
   "depends": {
     "fabricloader": "*",
-    "minecraft": "${minecraft}",
+        "minecraft": "1.21.4",
     "java": "${java}",
     "fabric-api": "*",
     "midnightlib": "*"
